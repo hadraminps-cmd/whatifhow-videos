@@ -14,6 +14,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-11-26 | What If The Ice Cracks Under You? (fall through a frozen lake, 1-10-1 rule) | cel-shaded | D23eJQM1_a4
 2026-11-27 | What If a Rip Current Grabs You? 🌊 #shorts (rip current escape, flip float follow, twist: someone swims into the gap) | cel-shaded | GmQgKlRCVNU
 2026-11-28 | What If Your Car Sinks With You Inside? 🚗 #shorts (sinking car escape: seatbelt, window, out; twist: five seconds slower and you'd still be inside) | cel-shaded | -WReKsYdQHU
+2026-11-29 | What If Quicksand Grabs You? 😱 #shorts (quicksand: you float, legs are the trap, wiggle slowly; twist: the tide is the real danger) | cel-shaded | s4bKF46qwCc
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - swallowed by a whale (2021 humpback/lobster diver)
@@ -26,7 +27,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - a famous prison escape
 - an unsolved disappearance with no victims shown
 - lost in a whiteout blizzard
-- stuck in quicksand (you float; how to get out)
 - lost at sea on a life raft at night
 - how mosquito bites / hiccups / brain freeze / fighting a cold (only if told as a tense story)
 - trapped in an elevator during a blackout (what really happens, calm facts)
+- trapped on a cliff ledge as the tide rises (tidal cut-off, call for help)
