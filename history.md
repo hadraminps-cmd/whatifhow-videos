@@ -15,11 +15,11 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-11-27 | What If a Rip Current Grabs You? 🌊 #shorts (rip current escape, flip float follow, twist: someone swims into the gap) | cel-shaded | GmQgKlRCVNU
 2026-11-28 | What If Your Car Sinks With You Inside? 🚗 #shorts (sinking car escape: seatbelt, window, out; twist: five seconds slower and you'd still be inside) | cel-shaded | -WReKsYdQHU
 2026-11-29 | What If Quicksand Grabs You? 😱 #shorts (quicksand: you float, legs are the trap, wiggle slowly; twist: the tide is the real danger) | cel-shaded | s4bKF46qwCc
+2026-11-30 | What If Your Hair Stands Up in a Storm? ⚡ #shorts (lightning on a ridge: count 5 s per mile, never lie flat or shelter under a lone tree, car's metal shell saves you; twist: lightning strikes 10 miles from a storm, loops to hair standing up) | cel-shaded | n0NOQGDVaWc
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - swallowed by a whale (2021 humpback/lobster diver)
 - lift/elevator cable snaps
-- struck by lightning
 - what if you stopped sleeping
 - what if Hubble falls to Earth (NASA reboost RFI, Nov 2026)
 - trapped in a sinking submarine
@@ -31,3 +31,5 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - how mosquito bites / hiccups / brain freeze / fighting a cold (only if told as a tense story)
 - trapped in an elevator during a blackout (what really happens, calm facts)
 - trapped on a cliff ledge as the tide rises (tidal cut-off, call for help)
+- flash flood in a slot canyon (water arrives from a storm you can't see)
+- avalanche: what to do in the first 15 minutes
