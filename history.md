@@ -16,6 +16,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-11-28 | What If Your Car Sinks With You Inside? 🚗 #shorts (sinking car escape: seatbelt, window, out; twist: five seconds slower and you'd still be inside) | cel-shaded | -WReKsYdQHU
 2026-11-29 | What If Quicksand Grabs You? 😱 #shorts (quicksand: you float, legs are the trap, wiggle slowly; twist: the tide is the real danger) | cel-shaded | s4bKF46qwCc
 2026-11-30 | What If Your Hair Stands Up in a Storm? ⚡ #shorts (lightning on a ridge: count 5 s per mile, never lie flat or shelter under a lone tree, car's metal shell saves you; twist: lightning strikes 10 miles from a storm, loops to hair standing up) | cel-shaded | n0NOQGDVaWc
+2026-12-01 | What If an Avalanche Buries You? 😱 #shorts (avalanche: 80 mph in seconds, swim to the edge, debris sets like concrete, hand up + air pocket, 93% survive if dug out in 15 min; twist: 9 in 10 are triggered by the victim or their group, loops to the crack under your skis) | cel-shaded | u-8_ijae3HY
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - swallowed by a whale (2021 humpback/lobster diver)
@@ -32,4 +33,4 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - trapped in an elevator during a blackout (what really happens, calm facts)
 - trapped on a cliff ledge as the tide rises (tidal cut-off, call for help)
 - flash flood in a slot canyon (water arrives from a storm you can't see)
-- avalanche: what to do in the first 15 minutes
+- tree well / snow immersion while skiing (calm facts, buddy system)
