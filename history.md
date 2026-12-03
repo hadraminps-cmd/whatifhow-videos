@@ -18,10 +18,10 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-11-30 | What If Your Hair Stands Up in a Storm? ⚡ #shorts (lightning on a ridge: count 5 s per mile, never lie flat or shelter under a lone tree, car's metal shell saves you; twist: lightning strikes 10 miles from a storm, loops to hair standing up) | cel-shaded | n0NOQGDVaWc
 2026-12-01 | What If an Avalanche Buries You? 😱 #shorts (avalanche: 80 mph in seconds, swim to the edge, debris sets like concrete, hand up + air pocket, 93% survive if dug out in 15 min; twist: 9 in 10 are triggered by the victim or their group, loops to the crack under your skis) | cel-shaded | u-8_ijae3HY
 2026-12-02 | What If a Flash Flood Hits Your Canyon? 🌊 #shorts (slot canyon flash flood: storm miles away under blue sky, stream turns muddy + branches, can't outrun it, 6 in of moving water knocks you down, climb high; twist: a log jammed ABOVE your ledge = old flood line, loops to the roar) | cel-shaded | o0HfzvtPnsc
+2026-12-03 | What If Your Elevator Cable Snaps? 😱 #shorts (elevator cable snap: 4-8 cables, one holds the car, safety brakes grab the rails, cars are ventilated, press the alarm; twist: people have died climbing out because a stuck car can suddenly move, loops to your stomach dropping) | cel-shaded | kOugRfpD26Q
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - swallowed by a whale (2021 humpback/lobster diver)
-- lift/elevator cable snaps
 - what if you stopped sleeping
 - what if Hubble falls to Earth (NASA reboost RFI, Nov 2026)
 - trapped in a sinking submarine
@@ -31,6 +31,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - lost in a whiteout blizzard
 - lost at sea on a life raft at night
 - how mosquito bites / hiccups / brain freeze / fighting a cold (only if told as a tense story)
-- trapped in an elevator during a blackout (what really happens, calm facts)
 - trapped on a cliff ledge as the tide rises (tidal cut-off, call for help)
 - tree well / snow immersion while skiing (calm facts, buddy system)
+- what if you're struck by a meteorite (Ann Hodges 1954, true story)
+- trapped in a hot car / heatstroke race against time (calm facts)
