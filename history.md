@@ -19,9 +19,9 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-12-01 | What If an Avalanche Buries You? 😱 #shorts (avalanche: 80 mph in seconds, swim to the edge, debris sets like concrete, hand up + air pocket, 93% survive if dug out in 15 min; twist: 9 in 10 are triggered by the victim or their group, loops to the crack under your skis) | cel-shaded | u-8_ijae3HY
 2026-12-02 | What If a Flash Flood Hits Your Canyon? 🌊 #shorts (slot canyon flash flood: storm miles away under blue sky, stream turns muddy + branches, can't outrun it, 6 in of moving water knocks you down, climb high; twist: a log jammed ABOVE your ledge = old flood line, loops to the roar) | cel-shaded | o0HfzvtPnsc
 2026-12-03 | What If Your Elevator Cable Snaps? 😱 #shorts (elevator cable snap: 4-8 cables, one holds the car, safety brakes grab the rails, cars are ventilated, press the alarm; twist: people have died climbing out because a stuck car can suddenly move, loops to your stomach dropping) | cel-shaded | kOugRfpD26Q
+2026-12-04 | What If a Whale Swallows You? 🐋 #shorts (humpback engulfs a lobster diver 45 ft down: no teeth, baleen, throat ~ fist-sized so it can't swallow you, breathe and count ~30 s, it surfaces, shakes its head and spits you out; true story Cape Cod June 2021; twist: the whale wasn't even fully grown, loops to everything going black) | cel-shaded | _l5NcLU4ebQ
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
-- swallowed by a whale (2021 humpback/lobster diver)
 - what if you stopped sleeping
 - what if Hubble falls to Earth (NASA reboost RFI, Nov 2026)
 - trapped in a sinking submarine
@@ -35,3 +35,5 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - tree well / snow immersion while skiing (calm facts, buddy system)
 - what if you're struck by a meteorite (Ann Hodges 1954, true story)
 - trapped in a hot car / heatstroke race against time (calm facts)
+- what if you're caught in a waterspout or tornado at sea
+- what if you get the bends coming up too fast (diver story, calm facts)
