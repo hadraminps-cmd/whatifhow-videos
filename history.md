@@ -20,6 +20,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-12-02 | What If a Flash Flood Hits Your Canyon? 🌊 #shorts (slot canyon flash flood: storm miles away under blue sky, stream turns muddy + branches, can't outrun it, 6 in of moving water knocks you down, climb high; twist: a log jammed ABOVE your ledge = old flood line, loops to the roar) | cel-shaded | o0HfzvtPnsc
 2026-12-03 | What If Your Elevator Cable Snaps? 😱 #shorts (elevator cable snap: 4-8 cables, one holds the car, safety brakes grab the rails, cars are ventilated, press the alarm; twist: people have died climbing out because a stuck car can suddenly move, loops to your stomach dropping) | cel-shaded | kOugRfpD26Q
 2026-12-04 | What If a Whale Swallows You? 🐋 #shorts (humpback engulfs a lobster diver 45 ft down: no teeth, baleen, throat ~ fist-sized so it can't swallow you, breathe and count ~30 s, it surfaces, shakes its head and spits you out; true story Cape Cod June 2021; twist: the whale wasn't even fully grown, loops to everything going black) | cel-shaded | _l5NcLU4ebQ
+2026-12-05 | What If a Rock From Space Hits You? ☄️ #shorts (Ann Hodges, Sylacauga AL, 30 Nov 1954: napping on couch, 8.5 lb meteorite through roof, hits radio, bounces into her side; neighbours think plane crash / Soviet attack; crowd; Air Force takes rock; only confirmed person hit; giant bruise; twist: landlady sues for the rock because it came through HER roof, loops to the meteor smashing the roof) | cel-shaded | Iy8rdynXLIA
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - what if you stopped sleeping
@@ -33,7 +34,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - how mosquito bites / hiccups / brain freeze / fighting a cold (only if told as a tense story)
 - trapped on a cliff ledge as the tide rises (tidal cut-off, call for help)
 - tree well / snow immersion while skiing (calm facts, buddy system)
-- what if you're struck by a meteorite (Ann Hodges 1954, true story)
 - trapped in a hot car / heatstroke race against time (calm facts)
 - what if you're caught in a waterspout or tornado at sea
 - what if you get the bends coming up too fast (diver story, calm facts)
+- the Hodges meteorite's second piece: farmer Julius McKinney's mules found it (follow-up story)
