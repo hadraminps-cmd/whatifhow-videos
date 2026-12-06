@@ -21,6 +21,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-12-03 | What If Your Elevator Cable Snaps? 😱 #shorts (elevator cable snap: 4-8 cables, one holds the car, safety brakes grab the rails, cars are ventilated, press the alarm; twist: people have died climbing out because a stuck car can suddenly move, loops to your stomach dropping) | cel-shaded | kOugRfpD26Q
 2026-12-04 | What If a Whale Swallows You? 🐋 #shorts (humpback engulfs a lobster diver 45 ft down: no teeth, baleen, throat ~ fist-sized so it can't swallow you, breathe and count ~30 s, it surfaces, shakes its head and spits you out; true story Cape Cod June 2021; twist: the whale wasn't even fully grown, loops to everything going black) | cel-shaded | _l5NcLU4ebQ
 2026-12-05 | What If a Rock From Space Hits You? ☄️ #shorts (Ann Hodges, Sylacauga AL, 30 Nov 1954: napping on couch, 8.5 lb meteorite through roof, hits radio, bounces into her side; neighbours think plane crash / Soviet attack; crowd; Air Force takes rock; only confirmed person hit; giant bruise; twist: landlady sues for the rock because it came through HER roof, loops to the meteor smashing the roof) | cel-shaded | Iy8rdynXLIA
+2026-12-06 | What If You Surface Too Fast? 🤿 #shorts (the bends: 30 m down, gauge in the red, pressure packs nitrogen into blood, shoot up = shaken soda, bubbles in joints/spine/brain, rise 9 m/min, 3-min safety stop at 5 m, surface fine; twist: on the flight home cabin pressure drops and the bubbles grow, knee burning, loops to 'thirty metres down') | cel-shaded | fENlJJaRtVU
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - what if you stopped sleeping
@@ -36,5 +37,5 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - tree well / snow immersion while skiing (calm facts, buddy system)
 - trapped in a hot car / heatstroke race against time (calm facts)
 - what if you're caught in a waterspout or tornado at sea
-- what if you get the bends coming up too fast (diver story, calm facts)
 - the Hodges meteorite's second piece: farmer Julius McKinney's mules found it (follow-up story)
+- trapped in an airliner as cabin pressure is lost (oxygen masks, time of useful consciousness, calm facts)
