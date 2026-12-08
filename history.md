@@ -23,9 +23,9 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-12-05 | What If a Rock From Space Hits You? ☄️ #shorts (Ann Hodges, Sylacauga AL, 30 Nov 1954: napping on couch, 8.5 lb meteorite through roof, hits radio, bounces into her side; neighbours think plane crash / Soviet attack; crowd; Air Force takes rock; only confirmed person hit; giant bruise; twist: landlady sues for the rock because it came through HER roof, loops to the meteor smashing the roof) | cel-shaded | Iy8rdynXLIA
 2026-12-06 | What If You Surface Too Fast? 🤿 #shorts (the bends: 30 m down, gauge in the red, pressure packs nitrogen into blood, shoot up = shaken soda, bubbles in joints/spine/brain, rise 9 m/min, 3-min safety stop at 5 m, surface fine; twist: on the flight home cabin pressure drops and the bubbles grow, knee burning, loops to 'thirty metres down') | cel-shaded | fENlJJaRtVU
 2026-12-07 | What If Your Plane Loses Cabin Pressure? ✈️ #shorts (rapid decompression at 35,000 ft: bang + fog, masks drop, as little as 30 s of useful consciousness, hypoxia feels calm/happy not like choking, mask on yours first, bag won't inflate but O2 flows, pilots dive to breathable air; twist: the man beside you is smiling with his mask in his lap because he feels fine, loops to the bang) | cel-shaded | kCBjWX_nYp4
+2026-12-08 | What Happens If You Don't Sleep for 3 Days? 😵 #shorts (3 days awake: walls move, a voice whispers, brain patches fall asleep while eyes stay open, Randy Gardner 11 days 1964, Guinness stopped tracking in 1997; twist: the clock's second hand jumps 4 s = a microsleep you never noticed, loops to 'you've been awake') | cel-shaded | gPjw1BU-q3s
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
-- what if you stopped sleeping
 - what if Hubble falls to Earth (NASA reboost RFI, Nov 2026)
 - trapped in a sinking submarine
 - lost in a cave as the water rises
