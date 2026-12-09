@@ -24,6 +24,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-12-06 | What If You Surface Too Fast? 🤿 #shorts (the bends: 30 m down, gauge in the red, pressure packs nitrogen into blood, shoot up = shaken soda, bubbles in joints/spine/brain, rise 9 m/min, 3-min safety stop at 5 m, surface fine; twist: on the flight home cabin pressure drops and the bubbles grow, knee burning, loops to 'thirty metres down') | cel-shaded | fENlJJaRtVU
 2026-12-07 | What If Your Plane Loses Cabin Pressure? ✈️ #shorts (rapid decompression at 35,000 ft: bang + fog, masks drop, as little as 30 s of useful consciousness, hypoxia feels calm/happy not like choking, mask on yours first, bag won't inflate but O2 flows, pilots dive to breathable air; twist: the man beside you is smiling with his mask in his lap because he feels fine, loops to the bang) | cel-shaded | kCBjWX_nYp4
 2026-12-08 | What Happens If You Don't Sleep for 3 Days? 😵 #shorts (3 days awake: walls move, a voice whispers, brain patches fall asleep while eyes stay open, Randy Gardner 11 days 1964, Guinness stopped tracking in 1997; twist: the clock's second hand jumps 4 s = a microsleep you never noticed, loops to 'you've been awake') | cel-shaded | gPjw1BU-q3s
+2026-12-09 | What Happens If You Eat a Carolina Reaper? 🌶️ #shorts (Carolina Reaper bite: capsaicin is an oily chemical, triggers TRPV1 heat sensors above 43 C so brain thinks tongue is on fire, ~200x hotter than a jalapeno (1.64M SHU), sweat + tears to cool and wash, myth: water can't wash oily capsaicin away, milk's casein grabs it; twist: endorphins make you feel amazing so you reach for one more, loops to the first bite) | cel-shaded | tobQ5CewHGg
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - what if Hubble falls to Earth (NASA reboost RFI, Nov 2026)
@@ -41,3 +42,5 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - the Hodges meteorite's second piece: farmer Julius McKinney's mules found it (follow-up story)
 - what if you never blinked (body myth, tense 'you' story)
 - what happens to your body in a lightning-fast elevator drop vs free fall (science myth)
+- what if you eat a ghost-pepper-hot wing on an empty stomach / why spicy food makes you hiccup (body myth)
+- brain freeze: what actually happens when you gulp a slushie too fast (tense 'you' story)
