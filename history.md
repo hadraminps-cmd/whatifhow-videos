@@ -25,6 +25,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-12-07 | What If Your Plane Loses Cabin Pressure? ✈️ #shorts (rapid decompression at 35,000 ft: bang + fog, masks drop, as little as 30 s of useful consciousness, hypoxia feels calm/happy not like choking, mask on yours first, bag won't inflate but O2 flows, pilots dive to breathable air; twist: the man beside you is smiling with his mask in his lap because he feels fine, loops to the bang) | cel-shaded | kCBjWX_nYp4
 2026-12-08 | What Happens If You Don't Sleep for 3 Days? 😵 #shorts (3 days awake: walls move, a voice whispers, brain patches fall asleep while eyes stay open, Randy Gardner 11 days 1964, Guinness stopped tracking in 1997; twist: the clock's second hand jumps 4 s = a microsleep you never noticed, loops to 'you've been awake') | cel-shaded | gPjw1BU-q3s
 2026-12-09 | What Happens If You Eat a Carolina Reaper? 🌶️ #shorts (Carolina Reaper bite: capsaicin is an oily chemical, triggers TRPV1 heat sensors above 43 C so brain thinks tongue is on fire, ~200x hotter than a jalapeno (1.64M SHU), sweat + tears to cool and wash, myth: water can't wash oily capsaicin away, milk's casein grabs it; twist: endorphins make you feel amazing so you reach for one more, loops to the first bite) | cel-shaded | tobQ5CewHGg
+2026-12-10 | What Happens If You Stop Blinking? 👁️ #shorts (staring-contest final: 15 blinks a minute, each blink spreads the tear film, cornea has no blood vessels so it takes oxygen from the air through the tear film, film dries in patches, cornea has 300-600x more nerves than skin, screens cut blinking by two thirds; rival's eyes stream, then you blink; eyes shut ~10% of waking day, brain switches off part of vision during each blink; twist: you blinked during this video and missed every one, loops to 'Don't blink') | cel-shaded | VB85ZhLfibk
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - what if Hubble falls to Earth (NASA reboost RFI, Nov 2026)
@@ -40,7 +41,8 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - trapped in a hot car / heatstroke race against time (calm facts)
 - what if you're caught in a waterspout or tornado at sea
 - the Hodges meteorite's second piece: farmer Julius McKinney's mules found it (follow-up story)
-- what if you never blinked (body myth, tense 'you' story)
 - what happens to your body in a lightning-fast elevator drop vs free fall (science myth)
 - what if you eat a ghost-pepper-hot wing on an empty stomach / why spicy food makes you hiccup (body myth)
 - brain freeze: what actually happens when you gulp a slushie too fast (tense 'you' story)
+- what happens if you crack your knuckles (gas bubble myth, tense 'you' story)
+- what happens to your ears on a fast plane descent (pressure, eustachian tube, tense 'you' story)
