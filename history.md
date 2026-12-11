@@ -26,6 +26,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-12-08 | What Happens If You Don't Sleep for 3 Days? 😵 #shorts (3 days awake: walls move, a voice whispers, brain patches fall asleep while eyes stay open, Randy Gardner 11 days 1964, Guinness stopped tracking in 1997; twist: the clock's second hand jumps 4 s = a microsleep you never noticed, loops to 'you've been awake') | cel-shaded | gPjw1BU-q3s
 2026-12-09 | What Happens If You Eat a Carolina Reaper? 🌶️ #shorts (Carolina Reaper bite: capsaicin is an oily chemical, triggers TRPV1 heat sensors above 43 C so brain thinks tongue is on fire, ~200x hotter than a jalapeno (1.64M SHU), sweat + tears to cool and wash, myth: water can't wash oily capsaicin away, milk's casein grabs it; twist: endorphins make you feel amazing so you reach for one more, loops to the first bite) | cel-shaded | tobQ5CewHGg
 2026-12-10 | What Happens If You Stop Blinking? 👁️ #shorts (staring-contest final: 15 blinks a minute, each blink spreads the tear film, cornea has no blood vessels so it takes oxygen from the air through the tear film, film dries in patches, cornea has 300-600x more nerves than skin, screens cut blinking by two thirds; rival's eyes stream, then you blink; eyes shut ~10% of waking day, brain switches off part of vision during each blink; twist: you blinked during this video and missed every one, loops to 'Don't blink') | cel-shaded | VB85ZhLfibk
+2026-12-11 | What If You Get Lost in a Whiteout? ❄️ #shorts (whiteout: ice crystals scatter light so the horizon vanishes, without the sun people walk in circles some under 20 m wide because tiny step errors add up, footprints you find are your own, below 35C = hypothermia, shivering = muscles burning fuel for heat, myth: eating snow costs body heat, stop and dig a snow cave (snow is mostly air; ~0C inside at -40 outside); twist: at dawn the cabin was 30 m away all night, loops to 'in a whiteout') | cel-shaded | l9Qm9DzANCk
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - what if Hubble falls to Earth (NASA reboost RFI, Nov 2026)
@@ -33,7 +34,6 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - lost in a cave as the water rises
 - a famous prison escape
 - an unsolved disappearance with no victims shown
-- lost in a whiteout blizzard
 - lost at sea on a life raft at night
 - how mosquito bites / hiccups / brain freeze / fighting a cold (only if told as a tense story)
 - trapped on a cliff ledge as the tide rises (tidal cut-off, call for help)
@@ -46,3 +46,4 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - brain freeze: what actually happens when you gulp a slushie too fast (tense 'you' story)
 - what happens if you crack your knuckles (gas bubble myth, tense 'you' story)
 - what happens to your ears on a fast plane descent (pressure, eustachian tube, tense 'you' story)
+- what happens to your body in a sauna that's too hot (heat stroke vs sweating, tense 'you' story)
