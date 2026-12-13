@@ -28,6 +28,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-12-10 | What Happens If You Stop Blinking? 👁️ #shorts (staring-contest final: 15 blinks a minute, each blink spreads the tear film, cornea has no blood vessels so it takes oxygen from the air through the tear film, film dries in patches, cornea has 300-600x more nerves than skin, screens cut blinking by two thirds; rival's eyes stream, then you blink; eyes shut ~10% of waking day, brain switches off part of vision during each blink; twist: you blinked during this video and missed every one, loops to 'Don't blink') | cel-shaded | VB85ZhLfibk
 2026-12-11 | What If You Get Lost in a Whiteout? ❄️ #shorts (whiteout: ice crystals scatter light so the horizon vanishes, without the sun people walk in circles some under 20 m wide because tiny step errors add up, footprints you find are your own, below 35C = hypothermia, shivering = muscles burning fuel for heat, myth: eating snow costs body heat, stop and dig a snow cave (snow is mostly air; ~0C inside at -40 outside); twist: at dawn the cabin was 30 m away all night, loops to 'in a whiteout') | cel-shaded | l9Qm9DzANCk
 2026-12-12 | What If You Hiccup While Hiding? 😱 #shorts (hiding in a closet when you hiccup, footsteps stop; diaphragm spasm pulls air in, vocal cords slam shut ~35 ms later = the hic, stretched stomach (eating fast, fizzy drinks) is the usual trigger, myth: a scare cures them (no cure proven for everyone), holding breath raises blood CO2 which suppresses hiccups, most stop in minutes, Charles Osborne hiccupped 68 years 1922-1990; twist: the footsteps leave, then someone hiding in the coats behind you goes 'hic', loops to frame 0) | cel-shaded | QHYVdrkTalU
+2026-12-13 | What If Brain Freeze Hits With 10 Seconds Left? 🥶 #shorts (slushie-chugging final, brain freeze: brain isn't freezing, cold on the roof of the mouth makes vessels clamp then snap open, warm blood floods an artery, pain sensors fire down the trigeminal nerve which also wires the forehead = referred pain, fades in under 2 min, press warm tongue to roof of mouth; twist: you win... it's a tie, sudden death with a bigger slushie and ten seconds, loops to 'Ten seconds left') | cel-shaded | Sluaz25uv9s
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - what if Hubble falls to Earth (NASA reboost RFI, Nov 2026)
@@ -44,8 +45,8 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - the Hodges meteorite's second piece: farmer Julius McKinney's mules found it (follow-up story)
 - what happens to your body in a lightning-fast elevator drop vs free fall (science myth)
 - what if you eat a ghost-pepper-hot wing on an empty stomach / why spicy food makes you hiccup (body myth)
-- brain freeze: what actually happens when you gulp a slushie too fast (tense 'you' story)
 - what happens if you crack your knuckles (gas bubble myth, tense 'you' story)
 - what happens to your ears on a fast plane descent (pressure, eustachian tube, tense 'you' story)
 - what happens to your body in a sauna that's too hot (heat stroke vs sweating, tense 'you' story)
 - what happens if you yawn in a silent room / why yawns are contagious (tense 'you' story)
+- what happens if you stand up too fast and everything goes dark (orthostatic dizziness, tense 'you' story)
