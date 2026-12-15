@@ -30,6 +30,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-12-12 | What If You Hiccup While Hiding? 😱 #shorts (hiding in a closet when you hiccup, footsteps stop; diaphragm spasm pulls air in, vocal cords slam shut ~35 ms later = the hic, stretched stomach (eating fast, fizzy drinks) is the usual trigger, myth: a scare cures them (no cure proven for everyone), holding breath raises blood CO2 which suppresses hiccups, most stop in minutes, Charles Osborne hiccupped 68 years 1922-1990; twist: the footsteps leave, then someone hiding in the coats behind you goes 'hic', loops to frame 0) | cel-shaded | QHYVdrkTalU
 2026-12-13 | What If Brain Freeze Hits With 10 Seconds Left? 🥶 #shorts (slushie-chugging final, brain freeze: brain isn't freezing, cold on the roof of the mouth makes vessels clamp then snap open, warm blood floods an artery, pain sensors fire down the trigeminal nerve which also wires the forehead = referred pain, fades in under 2 min, press warm tongue to roof of mouth; twist: you win... it's a tie, sudden death with a bigger slushie and ten seconds, loops to 'Ten seconds left') | cel-shaded | Sluaz25uv9s
 2026-12-14 | What Happens If You Stand Up Too Fast? 😵 #shorts (head rush on a hot rooftop: up to 1 L of blood pools in the legs, retina runs short of oxygen first so vision goes dark, neck pressure sensors speed up the heart, heat + thirst leave less blood volume, myth: stay up = wrong, sit with head down, cross legs and squeeze; twist: you sat on the very edge, friend below yells 'don't stand up!', match-cut loop to the opening) | cel-shaded | vPk6MxkEUSs
+2026-12-15 | What If Your Helmet Fills With Water in Space? 😱 #shorts (spacewalk helmet leak, Luca Parmitano EVA 23 July 2013: water doesn't fall in orbit, surface tension makes a blob that clings to your face, it came from the suit's cooling loop (4 L in tubes), ~1.5 L = three bottles, sunset every 90-min lap (45 min dark), water kills the radio, safety-cable reel tugs ~3 lb back to the airlock, NASA helmets now carry a snorkel + absorbent pad; twist: a week earlier the helmet already had half a litre of water, they blamed a drink bag and sent you back out, loops to '400 km above Earth') | cel-shaded | 04LeXF2Jixo
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - what if Hubble falls to Earth (NASA reboost RFI, Nov 2026)
@@ -39,6 +40,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - an unsolved disappearance with no victims shown
 - lost at sea on a life raft at night
 - how mosquito bites / brain freeze / fighting a cold (only if told as a tense story)
+- what happens to your body in a spacesuit if it rips (vacuum, ebullism, 15 s of consciousness; tense 'you' story)
 - trapped on a cliff ledge as the tide rises (tidal cut-off, call for help)
 - tree well / snow immersion while skiing (calm facts, buddy system)
 - trapped in a hot car / heatstroke race against time (calm facts)
