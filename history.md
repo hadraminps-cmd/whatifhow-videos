@@ -31,6 +31,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-12-13 | What If Brain Freeze Hits With 10 Seconds Left? 🥶 #shorts (slushie-chugging final, brain freeze: brain isn't freezing, cold on the roof of the mouth makes vessels clamp then snap open, warm blood floods an artery, pain sensors fire down the trigeminal nerve which also wires the forehead = referred pain, fades in under 2 min, press warm tongue to roof of mouth; twist: you win... it's a tie, sudden death with a bigger slushie and ten seconds, loops to 'Ten seconds left') | cel-shaded | Sluaz25uv9s
 2026-12-14 | What Happens If You Stand Up Too Fast? 😵 #shorts (head rush on a hot rooftop: up to 1 L of blood pools in the legs, retina runs short of oxygen first so vision goes dark, neck pressure sensors speed up the heart, heat + thirst leave less blood volume, myth: stay up = wrong, sit with head down, cross legs and squeeze; twist: you sat on the very edge, friend below yells 'don't stand up!', match-cut loop to the opening) | cel-shaded | vPk6MxkEUSs
 2026-12-15 | What If Your Helmet Fills With Water in Space? 😱 #shorts (spacewalk helmet leak, Luca Parmitano EVA 23 July 2013: water doesn't fall in orbit, surface tension makes a blob that clings to your face, it came from the suit's cooling loop (4 L in tubes), ~1.5 L = three bottles, sunset every 90-min lap (45 min dark), water kills the radio, safety-cable reel tugs ~3 lb back to the airlock, NASA helmets now carry a snorkel + absorbent pad; twist: a week earlier the helmet already had half a litre of water, they blamed a drink bag and sent you back out, loops to '400 km above Earth') | cel-shaded | 04LeXF2Jixo
+2026-12-16 | What Happens to Your Ears When a Plane Lands? ✈️ #shorts (airplane ear on landing with a cold: cabin air ~8,000 ft at cruise, thicker air on descent pushes the eardrum in like a thumb on a drum, eustachian tube ~3 mm wide only opens for a split second when you swallow/yawn, babies get a bottle on landing, a cold swells it shut, pinch nose + blow gently, myth: the pop isn't the eardrum bursting, it's the tube opening; twist: captain announces a go-around, so in five minutes your eardrum... loops to 'Your eardrum is bending inward') | cel-shaded | MK4cSux0dkM
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - what if Hubble falls to Earth (NASA reboost RFI, Nov 2026)
@@ -49,7 +50,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - what happens to your body in a lightning-fast elevator drop vs free fall (science myth)
 - what if you eat a ghost-pepper-hot wing on an empty stomach / why spicy food makes you hiccup (body myth)
 - what happens if you crack your knuckles (gas bubble myth, tense 'you' story)
-- what happens to your ears on a fast plane descent (pressure, eustachian tube, tense 'you' story)
 - what happens to your body in a sauna that's too hot (heat stroke vs sweating, tense 'you' story)
 - what happens if you yawn in a silent room / why yawns are contagious (tense 'you' story)
 - what happens if you hold your pee too long (bladder stretch receptors, tense 'you' story on a long bus ride)
+- what happens if you get the hiccups underwater / why you can't sneeze with your eyes open (body myth, tense 'you' story)
