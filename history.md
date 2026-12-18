@@ -33,6 +33,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-12-15 | What If Your Helmet Fills With Water in Space? 😱 #shorts (spacewalk helmet leak, Luca Parmitano EVA 23 July 2013: water doesn't fall in orbit, surface tension makes a blob that clings to your face, it came from the suit's cooling loop (4 L in tubes), ~1.5 L = three bottles, sunset every 90-min lap (45 min dark), water kills the radio, safety-cable reel tugs ~3 lb back to the airlock, NASA helmets now carry a snorkel + absorbent pad; twist: a week earlier the helmet already had half a litre of water, they blamed a drink bag and sent you back out, loops to '400 km above Earth') | cel-shaded | 04LeXF2Jixo
 2026-12-16 | What Happens to Your Ears When a Plane Lands? ✈️ #shorts (airplane ear on landing with a cold: cabin air ~8,000 ft at cruise, thicker air on descent pushes the eardrum in like a thumb on a drum, eustachian tube ~3 mm wide only opens for a split second when you swallow/yawn, babies get a bottle on landing, a cold swells it shut, pinch nose + blow gently, myth: the pop isn't the eardrum bursting, it's the tube opening; twist: captain announces a go-around, so in five minutes your eardrum... loops to 'Your eardrum is bending inward') | cel-shaded | MK4cSux0dkM
 2026-12-17 | What Happens If You Hold Your Pee Too Long? 😬 #shorts (bursting on a 2-hour bus ride: urge starts at ~200 ml, not even half full; stretch sensors in the wall alert the brain; wall folds flatten like a balloon; full ~500 ml = a water bottle; kidneys add ~70 ml/hour; one ring of muscle squeezed by the brain holds it in; myth: bursting is rare (drinking + injury), the body lets go first; habit = overstretched bladder empties badly, infection risk; twist: rest-stop WC is OUT OF ORDER, 'and the next toilet?' loops to 'Two hours') | cel-shaded | N8nOS4OpFbY
+2026-12-18 | What If You Fell Into a Black Hole? 🕳️ #shorts (falling into a black hole: feet pulled harder than head, not even light escapes, small black holes spaghettify you, Sgr A*-size (4 million Suns) lets you reach the edge in one piece, myth: black holes don't suck (swap the Sun, same orbit), gravity slows time, past the horizon ~13 s per NASA's 2024 simulation; twist: the crew never sees you fall in, you freeze at the edge forever, loops to 'You're falling') | cel-shaded | hpdCppHIrWc
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - what if Hubble falls to Earth (NASA reboost RFI, Nov 2026)
@@ -47,6 +48,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - tree well / snow immersion while skiing (calm facts, buddy system)
 - trapped in a hot car / heatstroke race against time (calm facts)
 - what if you're caught in a waterspout or tornado at sea
+- what happens if you go to Venus / Jupiter (pressure, heat; tense 'you' story)
 - the Hodges meteorite's second piece: farmer Julius McKinney's mules found it (follow-up story)
 - what happens to your body in a lightning-fast elevator drop vs free fall (science myth)
 - what if you eat a ghost-pepper-hot wing on an empty stomach / why spicy food makes you hiccup (body myth)
