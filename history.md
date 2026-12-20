@@ -35,6 +35,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-12-17 | What Happens If You Hold Your Pee Too Long? 😬 #shorts (bursting on a 2-hour bus ride: urge starts at ~200 ml, not even half full; stretch sensors in the wall alert the brain; wall folds flatten like a balloon; full ~500 ml = a water bottle; kidneys add ~70 ml/hour; one ring of muscle squeezed by the brain holds it in; myth: bursting is rare (drinking + injury), the body lets go first; habit = overstretched bladder empties badly, infection risk; twist: rest-stop WC is OUT OF ORDER, 'and the next toilet?' loops to 'Two hours') | cel-shaded | N8nOS4OpFbY
 2026-12-18 | What If You Fell Into a Black Hole? 🕳️ #shorts (falling into a black hole: feet pulled harder than head, not even light escapes, small black holes spaghettify you, Sgr A*-size (4 million Suns) lets you reach the edge in one piece, myth: black holes don't suck (swap the Sun, same orbit), gravity slows time, past the horizon ~13 s per NASA's 2024 simulation; twist: the crew never sees you fall in, you freeze at the edge forever, loops to 'You're falling') | cel-shaded | hpdCppHIrWc
 2026-12-19 | What Happens If You Land on Venus? 🌋 #shorts (Venus lander: acid clouds hiss, safe zone you fell past, 467 C melts lead, hotter than Mercury though Mercury is closer, CO2 traps heat like a blanket, 93x Earth's pressure = 900 m under the sea, Venera 13 record 127 min, ~50 km up the air pressure is like Earth's, fire your balloon and rise; twist: the acid eats the balloon and once again you're falling into the clouds, loops to frame 0) | cel-shaded | 1GZKaGE4Eys
+2026-12-20 | What Happens If You Crack Your Knuckles? 😬 #shorts (knuckle pops inside a silent bank vault, guard wakes; synovial fluid like engine oil, holds dissolved gas like soda fizz, pulling the joint apart drops pressure so a gas bubble snaps open in under 1/3 s (MRI 2015), same knuckle can't pop again for ~20 min while gas dissolves back, myth: no arthritis (doctor cracked only his left hand for 60 years); you bend it silently, dial clicks, door opens; twist: then right behind you... loops to 'Pop!') | cel-shaded | 2riDbhg-tjs
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - what if Hubble falls to Earth (NASA reboost RFI, Nov 2026)
@@ -53,7 +54,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - the Hodges meteorite's second piece: farmer Julius McKinney's mules found it (follow-up story)
 - what happens to your body in a lightning-fast elevator drop vs free fall (science myth)
 - what if you eat a ghost-pepper-hot wing on an empty stomach / why spicy food makes you hiccup (body myth)
-- what happens if you crack your knuckles (gas bubble myth, tense 'you' story)
 - what happens to your body in a sauna that's too hot (heat stroke vs sweating, tense 'you' story)
 - what happens if you yawn in a silent room / why yawns are contagious (tense 'you' story)
 - what happens if you get the hiccups underwater / why you can't sneeze with your eyes open (body myth, tense 'you' story)
+- what happens if you crack your neck or back (same cavitation, when it's NOT safe; tense 'you' story)
