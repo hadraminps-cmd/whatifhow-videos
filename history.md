@@ -38,6 +38,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-12-20 | What Happens If You Crack Your Knuckles? 😬 #shorts (knuckle pops inside a silent bank vault, guard wakes; synovial fluid like engine oil, holds dissolved gas like soda fizz, pulling the joint apart drops pressure so a gas bubble snaps open in under 1/3 s (MRI 2015), same knuckle can't pop again for ~20 min while gas dissolves back, myth: no arthritis (doctor cracked only his left hand for 60 years); you bend it silently, dial clicks, door opens; twist: then right behind you... loops to 'Pop!') | cel-shaded | 2riDbhg-tjs
 2026-12-21 | What If You Wake Up and Can't Move? 😱 #shorts (sleep paralysis: awake but frozen, a shadow in the corner; in dream sleep the brain switches muscles off so you don't act dreams out, mind woke before the body, the figure is your own dream still playing, Old Hag folklore in Newfoundland, eyes + breathing never switch off, at least 1 in 13 people, harmless and over in minutes, wiggle one toe; twist: false awakening, the lamp won't click on because you only dreamed you woke up, 'And now...' loops to 'You're awake, and you can't move') | cel-shaded | yfY0cnAAXI8
 2026-12-22 | What If Your Foot Falls Asleep on the Train? 😱 #shorts (foot asleep on the last train as the doors close: myth, blood never stopped, crossing legs squashes the nerve beside the knee so it can't send messages and the foot goes numb, nerve signals race up to 120 m/s (~430 km/h, faster than a racing car), the same nerve lifts the foot so toes flop and running could twist an ankle, uncross + wiggle toes, pressure off = nerve fires all at once = pins and needles; twist: you step off and read the sign, ELM PARK isn't your stop, yours is the next one, so you dive back in as the doors are closing, loops to frame 0) | cel-shaded | RLz-vNycqXY
+2026-12-23 | What If the Tide Traps You Against a Cliff? 🌊 #shorts (cut off by the tide at a cliff, flash-forward hook knee-deep on the ledge: Moon's gravity pulls the ocean into a bulge and Earth spins through it so high tide returns every 12 h 25 min, rule of twelfths = half the rise in hours 3+4, myth: swim for it, not yet: below 15 C cold water shock makes you gasp, passes in under a minute so float first, climb to the highest dry rock and call 999 for the Coastguard; twist: it's a full moon = spring tide, Sun's pull joins the Moon's so tonight's tide climbs higher, 'and the rock you're standing on...' loops to 'The sea is at your knees') | cel-shaded | pybT8ty9olE
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - what if Hubble falls to Earth (NASA reboost RFI, Nov 2026)
@@ -48,7 +49,6 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - lost at sea on a life raft at night
 - how mosquito bites / brain freeze / fighting a cold (only if told as a tense story)
 - what happens to your body in a spacesuit if it rips (vacuum, ebullism, 15 s of consciousness; tense 'you' story)
-- trapped on a cliff ledge as the tide rises (tidal cut-off, call for help)
 - tree well / snow immersion while skiing (calm facts, buddy system)
 - trapped in a hot car / heatstroke race against time (calm facts)
 - what if you're caught in a waterspout or tornado at sea
@@ -62,3 +62,4 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - what happens if you crack your neck or back (same cavitation, when it's NOT safe; tense 'you' story)
 - what happens if you sleepwalk out of the house (body/sleep science, calm facts, tense 'you' story)
 - why your ears ring after a loud concert (hair cells, tense 'you' story)
+- what happens if you get stung by a jellyfish while swimming (nematocysts fire in microseconds, myth: don't pee on it, vinegar for some species; tense 'you' story)
