@@ -43,6 +43,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-12-25 | What Happens If Your Ears Ring After a Concert? 🔊 #shorts (ringing ears after a concert, frame-0 hook 'DON'T IGNORE THE RINGING': concerts hit 110 dB, hearing can be damaged in 2 minutes, ~16,000 hair cells per ear each with a bristle tuft that sways with sound, too-loud sound damages them, birds regrow them but humans can't, brain turns up its own volume (central gain) so you hear a hiss = tinnitus, myth: fading by morning doesn't mean fine, in mice hearing tests came back normal while ~half the nerve links were gone for good (Kujawa & Liberman 2009), move away from speakers + earplugs; twist: the band runs back out for an encore, 'And...' loops to 'The bass drops') | cel-shaded | 29OeHXtDKDk
 2026-12-26 | What If You Can't Stop Yawning in an Interview? 🥱 #shorts (contagious yawn mid job interview, frame-0 hook 'DON'T YAWN.': half the people watching yawns caught one, myth: yawns aren't for oxygen (pure O2 didn't change yawning, Provine 1987), a yawn may cool the brain (stretch + deep breath push warm blood out, pull cooler blood in), a full yawn lasts ~6 s, nose breathers didn't yawn at all (Gallup 2007), yawns spread fastest from family (Norscia & Palagi 2011); twist: the boss who walks in is your mum and she's yawning, 'so your jaw...' loops to 'Your jaw is stretching') | cel-shaded | 3R0fO13jYIo
 2026-12-27 | What Happens If You Drink Seawater? 🌊 #shorts (drinking seawater on a life raft, frame-0 hook 'DON'T DRINK IT.', storm flash-forward: you gulp 'rainwater' off the canopy and it's salty; seawater ~3.5% salt, over 3x saltier than blood, kidneys can only make pee less salty than seawater so you pee out more water than you drank (NOAA), albatross salt glands above the eyes drip brine from the nostrils (Audubon); twist: the canopy was crusted with dried sea spray, sailors rinse it with the first rain, 'You didn't, so...' loops to 'you just gulped seawater') | cel-shaded | 7oMC69ILf6I
+2026-12-28 | What Happens If You Fall Into Jupiter? 🪐 #shorts (falling into Jupiter in a drop pod, frame-0 hook "THERE'S NO GROUND.": mostly hydrogen + helium like the Sun, no solid surface so the gas just thickens, gravity 2.5x Earth's (ESA), Great Red Spot twice as wide as Earth, NASA's Galileo probe 1995 lasted 58 min before the pressure (~23 atm) crushed it, deeper down hydrogen is squeezed into liquid metal; twist: after an hour you've fallen less than 1% of the way down 'and there's still nothing to land on', loops to frame 0) | cel-shaded | pmjdGLbAkPE
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - what if Hubble falls to Earth (NASA reboost RFI, Nov 2026)
@@ -56,7 +57,6 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - tree well / snow immersion while skiing (calm facts, buddy system)
 - trapped in a hot car / heatstroke race against time (calm facts)
 - what if you're caught in a waterspout or tornado at sea
-- what happens if you go to Jupiter (no surface, pressure, storms; tense 'you' story)
 - the Hodges meteorite's second piece: farmer Julius McKinney's mules found it (follow-up story)
 - what happens to your body in a lightning-fast elevator drop vs free fall (science myth)
 - what if you eat a ghost-pepper-hot wing on an empty stomach / why spicy food makes you hiccup (body myth)
@@ -68,3 +68,4 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - what happens if you sneeze with your eyes open / why you can't (body myth, tense 'you' story)
 - what happens if you swallow a fly while cycling (stomach acid, body myth, tense 'you' story)
 - what happens if you get seasick on a life raft (inner ear vs eyes mismatch; tense 'you' story)
+- what happens if you fall into Saturn's rings / try to land on Saturn (ring ice, it would float in water; tense 'you' story)
