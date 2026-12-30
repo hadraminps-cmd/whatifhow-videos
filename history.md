@@ -44,6 +44,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-12-26 | What If You Can't Stop Yawning in an Interview? 🥱 #shorts (contagious yawn mid job interview, frame-0 hook 'DON'T YAWN.': half the people watching yawns caught one, myth: yawns aren't for oxygen (pure O2 didn't change yawning, Provine 1987), a yawn may cool the brain (stretch + deep breath push warm blood out, pull cooler blood in), a full yawn lasts ~6 s, nose breathers didn't yawn at all (Gallup 2007), yawns spread fastest from family (Norscia & Palagi 2011); twist: the boss who walks in is your mum and she's yawning, 'so your jaw...' loops to 'Your jaw is stretching') | cel-shaded | 3R0fO13jYIo
 2026-12-27 | What Happens If You Drink Seawater? 🌊 #shorts (drinking seawater on a life raft, frame-0 hook 'DON'T DRINK IT.', storm flash-forward: you gulp 'rainwater' off the canopy and it's salty; seawater ~3.5% salt, over 3x saltier than blood, kidneys can only make pee less salty than seawater so you pee out more water than you drank (NOAA), albatross salt glands above the eyes drip brine from the nostrils (Audubon); twist: the canopy was crusted with dried sea spray, sailors rinse it with the first rain, 'You didn't, so...' loops to 'you just gulped seawater') | cel-shaded | 7oMC69ILf6I
 2026-12-28 | What Happens If You Fall Into Jupiter? 🪐 #shorts (falling into Jupiter in a drop pod, frame-0 hook "THERE'S NO GROUND.": mostly hydrogen + helium like the Sun, no solid surface so the gas just thickens, gravity 2.5x Earth's (ESA), Great Red Spot twice as wide as Earth, NASA's Galileo probe 1995 lasted 58 min before the pressure (~23 atm) crushed it, deeper down hydrogen is squeezed into liquid metal; twist: after an hour you've fallen less than 1% of the way down 'and there's still nothing to land on', loops to frame 0) | cel-shaded | pmjdGLbAkPE
+2026-12-30 | What If You Wake Up Outside at 3 A.M.? 😱 #shorts (sleepwalking, frame-0 hook 'YOU WALKED HERE ASLEEP': wake barefoot in the street at 3 a.m., door clicks shut; happens in deep non-REM sleep not dreams, movement areas wake while the prefrontal decision area stays asleep, memory off so no recall, ~7 in 100 sleepwalk at least once, myth: waking a sleepwalker isn't dangerous just confusing, guide them back to bed, after a night without sleep 9 in 10 sleepwalkers walked again in the lab (Zadra 2008); twist: you fall asleep, the front door clicks shut and your bed is empty, loops to frame 0) | cel-shaded | q3V7K9CB4V8
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - what if Hubble falls to Earth (NASA reboost RFI, Nov 2026)
@@ -63,9 +64,9 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - what happens to your body in a sauna that's too hot (heat stroke vs sweating, tense 'you' story)
 - what happens if you get the hiccups underwater / why you can't sneeze with your eyes open (body myth, tense 'you' story)
 - what happens if you crack your neck or back (same cavitation, when it's NOT safe; tense 'you' story)
-- what happens if you sleepwalk out of the house (body/sleep science, calm facts, tense 'you' story)
 - what happens if you get a nosebleed at altitude / why airplane food tastes bland (body myth, tense 'you' story)
 - what happens if you sneeze with your eyes open / why you can't (body myth, tense 'you' story)
 - what happens if you swallow a fly while cycling (stomach acid, body myth, tense 'you' story)
 - what happens if you get seasick on a life raft (inner ear vs eyes mismatch; tense 'you' story)
 - what happens if you fall into Saturn's rings / try to land on Saturn (ring ice, it would float in water; tense 'you' story)
+- what happens if you talk in your sleep / sleep-texting (sleep science, tense 'you' story)
