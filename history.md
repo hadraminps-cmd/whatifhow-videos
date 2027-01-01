@@ -46,6 +46,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 2026-12-28 | What Happens If You Fall Into Jupiter? 🪐 #shorts (falling into Jupiter in a drop pod, frame-0 hook "THERE'S NO GROUND.": mostly hydrogen + helium like the Sun, no solid surface so the gas just thickens, gravity 2.5x Earth's (ESA), Great Red Spot twice as wide as Earth, NASA's Galileo probe 1995 lasted 58 min before the pressure (~23 atm) crushed it, deeper down hydrogen is squeezed into liquid metal; twist: after an hour you've fallen less than 1% of the way down 'and there's still nothing to land on', loops to frame 0) | cel-shaded | pmjdGLbAkPE
 2026-12-30 | What If You Wake Up Outside at 3 A.M.? 😱 #shorts (sleepwalking, frame-0 hook 'YOU WALKED HERE ASLEEP': wake barefoot in the street at 3 a.m., door clicks shut; happens in deep non-REM sleep not dreams, movement areas wake while the prefrontal decision area stays asleep, memory off so no recall, ~7 in 100 sleepwalk at least once, myth: waking a sleepwalker isn't dangerous just confusing, guide them back to bed, after a night without sleep 9 in 10 sleepwalkers walked again in the lab (Zadra 2008); twist: you fall asleep, the front door clicks shut and your bed is empty, loops to frame 0) | cel-shaded | q3V7K9CB4V8
 2026-12-31 | What If Your Sub Cracks 11 km Under the Sea? 😱 #shorts (Challenger Deep dive, frame-0 hook 'YOUR WINDOW CRACKED.': window cracks 9 km down, ~11 km deep so Everest would sit under a mile of water, pressure 1,000x the air at the surface = a car on each fingernail, sunlight gone by 1 km, 3 in 4 deep-sea animals glow (Martini & Haddock 2017), no fish below ~8.2 km because they can't build enough TMAO, Trieste 1960: nearly 5 h down, silt 'like a bowl of milk', 20 min seeing nothing, 3 h up with a cracked window; twist: at nine km you hear it again, loops to 'Crack!') | cel-shaded | Gduug6rqdbg
+2027-01-01 | Why Do Mosquitoes Choose YOU? 🦟 #shorts (mosquito in your tent at night, frame-0 hook 'SHE CHOSE YOU.': whine stops = she landed; only females bite, they need blood to make eggs (males: no needle); she tracks your breath, 4% CO2, then body heat + skin smell; myth: not sweet blood, skin acids; one person 100x more attractive than another (Rockefeller/Cell 2022); the whine is her wings, hundreds of beats a second; saliva stops clotting, histamine = the itch; you hold your breath and slap; twist: your other arm starts itching and the whine is back in your ear, loops to frame 0) | cel-shaded | V2ThLMM1LLM
 
 ## IDEAS NOT YET USED (story/thriller angles fit best)
 - what if Hubble falls to Earth (NASA reboost RFI, Nov 2026)
@@ -54,7 +55,7 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - a famous prison escape
 - an unsolved disappearance with no victims shown
 - lost at sea on a life raft at night
-- how mosquito bites / brain freeze / fighting a cold (only if told as a tense story)
+- fighting a cold (only if told as a tense story)
 - what happens to your body in a spacesuit if it rips (vacuum, ebullism, 15 s of consciousness; tense 'you' story)
 - tree well / snow immersion while skiing (calm facts, buddy system)
 - trapped in a hot car / heatstroke race against time (calm facts)
@@ -71,3 +72,4 @@ Read by every scheduled run before picking a topic; each run adds its row after 
 - what happens if you get seasick on a life raft (inner ear vs eyes mismatch; tense 'you' story)
 - what happens if you fall into Saturn's rings / try to land on Saturn (ring ice, it would float in water; tense 'you' story)
 - what happens if you talk in your sleep / sleep-texting (sleep science, tense 'you' story)
+- what happens if a tick bites you on a hike (how it anchors, why it doesn't hurt, remove it right; tense 'you' story)
